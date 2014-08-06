@@ -27,13 +27,6 @@ Is this page incomplete? Is there anything wrong?<br />
 	'nimbus-recent-contributors' => 'Recent contributors to this page',
 	'nimbus-recent-contributors-info' => 'The following people recently contributed to this page.',
 	'nimbus-signup' => 'Sign up',
-	'nimbus-sidebar' => '* navigation
-** mainpage|mainpage-description
-** portal-url|portal
-** currentevents-url|currentevents
-** recentchanges-url|recentchanges
-** randompage-url|randompage
-** helppage|help',
 	'nimbus-welcome' => 'Welcome $1',
 );
 
@@ -320,7 +313,6 @@ $messages['fa'] = array(
 	'nimbus-more-actions' => 'اقدامات بیشتر',
 	'nimbus-more-wikis' => 'ویکی‌های بیشتر',
 	'nimbus-profile' => 'نمایه',
-	'nimbus-recent-contributors' => 'مشارکت‌کنندگان اخیر در این صفحه',
 	'nimbus-signup' => 'ثبت نام',
 	'nimbus-welcome' => 'خوش آمدی $1',
 );

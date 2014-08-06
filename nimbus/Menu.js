@@ -4,7 +4,6 @@
  * @file
  * @author Jack Phoenix <jack@countervandalism.net> - cleanup & removal of YUI dependency, etc.
  */
-/* global getElementsByClassName, menuitem_array, submenuitem_array, window, document, setTimeout, clearTimeout */
 var NimbusSkin = {
 	last_clicked: '',
 	m_timer: '',
@@ -47,7 +46,7 @@ var NimbusSkin = {
 	editMenuToggle: function() {
 		var submenu = document.getElementById( 'edit-sub-menu-id' );
 
-		if( submenu.style.display === 'block' ) {
+		if( submenu.style.display == 'block' ) {
 			submenu.style.display = 'none';
 		} else {
 			submenu.style.display = 'block';
@@ -60,7 +59,7 @@ var NimbusSkin = {
 		clearTimeout( NimbusSkin.m_timer );
 
 		if( !e ) {
-			e = window.event;
+			var e = window.event;
 		}
 		e.cancelBubble = true;
 		if( e.stopPropagation ) {
@@ -94,8 +93,8 @@ var NimbusSkin = {
 
 		if(
 			NimbusSkin.last_displayed === '' ||
-			( ( sub_menu_item.indexOf( NimbusSkin.last_displayed ) !== -1 ) &&
-				( sub_menu_item !== NimbusSkin.last_displayed ) )
+			( ( sub_menu_item.indexOf( NimbusSkin.last_displayed ) != -1 ) &&
+				( sub_menu_item != NimbusSkin.last_displayed ) )
 		)
 		{
 			NimbusSkin.do_menuItemAction( item );
@@ -105,7 +104,7 @@ var NimbusSkin = {
 			var the_last_displayed;
 			while( !exit && NimbusSkin.displayed_menus.length > 0 ) {
 				the_last_displayed = NimbusSkin.displayed_menus.pop();
-				if( ( sub_menu_item.indexOf( the_last_displayed ) === -1 ) ) {
+				if( ( sub_menu_item.indexOf( the_last_displayed ) == -1 ) ) {
 					NimbusSkin.doClear( the_last_displayed, '' );
 				} else {
 					NimbusSkin.displayed_menus.push( the_last_displayed );
@@ -131,7 +130,7 @@ var NimbusSkin = {
 		clearTimeout( NimbusSkin.m_timer );
 
 		if( !e ) {
-			e = window.event;
+			var e = window.event;
 		}
 		e.cancelBubble = true;
 		if( e.stopPropagation ) {
@@ -153,13 +152,13 @@ var NimbusSkin = {
 					var second_start = source_id.substr( 4 + source_id.indexOf( '_' ) - 1 );
 					var second_uscore = second_start.indexOf( '_' );
 					try {
-						source_id = source_id.substr( 4, source_id.indexOf( '_' ) + second_uscore-1 );
+						var source_id = source_id.substr( 4, source_id.indexOf( '_' ) + second_uscore-1 );
 						if( menuitem_array[source_id] ) {
 							document.getElementById( source_id ).style.backgroundColor = '#FFFCA9';
 						}
 					} catch( ex ) {}
 				} else {
-					source_id = source_id.substr( 4 );
+					var source_id = source_id.substr( 4 );
 					if( menuitem_array[source_id] ) {
 						document.getElementById( source_id ).style.backgroundColor = '#FFFCA9';
 					}
@@ -170,7 +169,7 @@ var NimbusSkin = {
 
 	clearBackground: function( e ) {
 		if( !e ) {
-			e = window.event;
+			var e = window.event;
 		}
 		e.cancelBubble = true;
 		if( e.stopPropagation ) {
@@ -192,7 +191,7 @@ var NimbusSkin = {
 
 	resetMenuBackground: function( e ) {
 		if( !e ) {
-			e = window.event;
+			var e = window.event;
 		}
 		e.cancelBubble = true;
 		if( e.stopPropagation ) {
@@ -213,7 +212,7 @@ var NimbusSkin = {
 
 	clearMenu: function( e ) {
 		if( !e ) {
-			e = window.event;
+			var e = window.event;
 		}
 		e.cancelBubble = true;
 		if( e.stopPropagation ) {
@@ -254,7 +253,7 @@ var NimbusSkin = {
 	},
 
 	show_more_category: function( el ) {
-		if( NimbusSkin.show === 'false' ) {
+		if( NimbusSkin.show == 'false' ) {
 			document.getElementById( el ).style.display = 'block';
 			NimbusSkin.show = 'true';
 		} else {
@@ -264,7 +263,7 @@ var NimbusSkin = {
 	},
 
 	show_actions: function( el, type ) {
-		if( type === 'show' ) {
+		if( type == 'show' ) {
 			clearTimeout( NimbusSkin._hide_timer );
 			if( !NimbusSkin._shown ) {
 				jQuery( '#more-tab' ).removeClass( 'more-tab-off' ).addClass( 'more-tab-on' );
