@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8ec42329_60e21602",
+        "filename": "skin.json",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1665
+      },
+      "writtenOn": "2015-06-14T23:27:52Z",
+      "side": 1,
+      "message": "Hi there has to be ResourceLoaderModule to set the location for the modules to look for or it has to be set here in each module. But it seems to have broke ResourceLoader because it won\u0027t be able to find the path.",
+      "revId": "e39750ef4ce8091eee58e2244c6f5128bf27b7f9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
