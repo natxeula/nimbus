@@ -5,6 +5,8 @@
  * @author Jack Phoenix <jack@countervandalism.net> - cleanup & removal of YUI dependency, etc.
  */
 /* global getElementsByClassName, window, document, setTimeout, clearTimeout */
+( function ( $ ) {
+
 var NimbusSkin = {
 	last_clicked: '',
 	m_timer: '',
@@ -352,3 +354,6 @@ $( function() {
 		NimbusSkin.show_more_category( 'more-wikis-menu' );
 	} );
 } );
+
+}( jQuery ) );
+
