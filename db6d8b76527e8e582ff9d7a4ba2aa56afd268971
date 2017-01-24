@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4efb0bce_4d0c3f45",
+        "filename": "Nimbus.skin.php",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2017-01-24T14:09:33Z",
+      "side": 0,
+      "message": "I think we\u0027ll want to keep this method around, just remove the $wgSupressPageTitle global from it (which also allows to ditch the $nsCheck variable and thus change that line (L94) to return (bool)!in_array( $this-\u003eskin-\u003egetTitle()-\u003egetNamespace(), $nsArray );).",
+      "range": {
+        "startLine": 73,
+        "startChar": 1,
+        "endLine": 73,
+        "endChar": 27
+      },
+      "revId": "db6d8b76527e8e582ff9d7a4ba2aa56afd268971",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
