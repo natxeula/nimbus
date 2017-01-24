@@ -48,11 +48,6 @@ div.mw-body {
 	color: #36b;
 }
 
-/* Hide [[MediaWiki:Tagline]] by default, just like how MonoBook & friends do it */
-p.subtitle {
-	display: none;
-}
-
 /* Styling for [[MediaWiki:Noarticletext]], the message shown on nonexistent pages */
 div.noarticletext {
 	border: 1px solid #ccc;
