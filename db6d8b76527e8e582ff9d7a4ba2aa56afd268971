@@ -39,6 +39,29 @@
       "revId": "db6d8b76527e8e582ff9d7a4ba2aa56afd268971",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4efb0bce_de80d04d",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 4
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2017-01-25T09:23:19Z",
+      "side": 0,
+      "message": "Since I seem to forget to ask this every time: why remove this rule? It\u0027s there for some level of consistency -- sites that want to use MediaWiki:Tagline can unhide it, just like how they have to do when using MonoBook (or Vector).",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 83
+      },
+      "revId": "db6d8b76527e8e582ff9d7a4ba2aa56afd268971",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
     }
   ]
 }
