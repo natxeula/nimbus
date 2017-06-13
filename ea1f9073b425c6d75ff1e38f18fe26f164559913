@@ -1,0 +1,412 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0e81134c_c8162ff6",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 690,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed on zeroes",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_a8dc0b4c",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 733,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#eff3f0",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_68594301",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 736,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "Maybe we should make a collective shared ResourceLoader module for all SocialProfile extensions. I know there\u0027s ext.socialprofile.clearfix, ext.socialprofile.flash, ext.socialprofile.responsive, and ext.socialprofile.lightBox already, but..\n\nPerhaps we could make a \"ext.socialprofile.shared\" module which calls dependencies on all of these, and then have this CSS extend that new module? (Although, this comment is somewhat out of scope, so it\u0027s not a blocker for getting this patch merged)",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_e813f303",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 737,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed on zeroes",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_88d7c727",
+        "filename": "nimbus/Nimbus.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 741,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed on zeroes",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_28c6db9d",
+        "filename": "skinStyles/ext.blogPage.articlesHome.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "separate lines for each selectors",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_880107bc",
+        "filename": "skinStyles/ext.blogPage.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_480b1fda",
+        "filename": "skinStyles/ext.miniInvite.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "use the shorthand color value, #333",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_a8064bcf",
+        "filename": "skinStyles/ext.miniInvite.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed on zeroes",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_c8ff0fa6",
+        "filename": "skinStyles/ext.pollNY.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_28f33be5",
+        "filename": "skinStyles/ext.pollNY.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no units needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_08f677d4",
+        "filename": "skinStyles/ext.pollNY.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_68106305",
+        "filename": "skinStyles/ext.pollNY.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_28dfbb6d",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_e891b39d",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_08e2f72e",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_88ed8724",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_a8f2cb01",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_68fce3d5",
+        "filename": "skinStyles/ext.quizGame.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_c894ef8f",
+        "filename": "skinStyles/ext.socialprofile.userboard.boardblast.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_28981bc3",
+        "filename": "skinStyles/ext.socialprofile.usergifts.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "#002bb8",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_6885c359",
+        "filename": "skinStyles/ext.socialprofile.userprofile.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_a88bab71",
+        "filename": "skinStyles/ext.socialprofile.userprofile.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e81134c_4880ff4b",
+        "filename": "skinStyles/ext.socialprofile.userprofile.css",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 3786
+      },
+      "writtenOn": "2017-06-13T17:08:45Z",
+      "side": 1,
+      "message": "no unit needed",
+      "revId": "ea1f9073b425c6d75ff1e38f18fe26f164559913",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
