@@ -847,6 +847,27 @@ input.search-button {
 	margin: 0px 3px 0px 0px;
 }
 
+/** Edit Profile **/
+.profile-tab-bar {
+	padding: 0px;
+}
+
+.profile-update-title {
+	padding: 0px;
+}
+
+.profile-tab-bar {
+	border-bottom: none;
+}
+
+.profile-tab {
+	border: none;
+}
+
+.profile-tab-on {
+	border: none;
+}
+
 /** BOTTOM NAV **/
 .bottom-left-nav {
 	margin: 15px 0px 0px 0px;
