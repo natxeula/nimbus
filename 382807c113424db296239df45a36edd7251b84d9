@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c156fcbc_69398bcf",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "ext.comments.css RL module is the one you wanna be piggybacking on to inject this...",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 1
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b817ab16_36eaaef0",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "This is also used by the Comments ext., Special:CommentIgnoreList, *but* that special page does not (AFAIK) load ext.comments.css so you might find this rather tricky to inject. Maybe we should check if this is needed or if the rule can be moved to Comments or something...",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 1
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc1c27a0_3c5121ff",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "PictureGame has quite a few CSS-only modules, but it should be easy enough to find the proper, new homes for these...",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 1
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "113bef21_8cb46f00",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": ".game-unit-container is the RandomGameUnit ext. (which *should* have its own CSS module these days), whereas .bottom-left-nav-container is Nimbus\u0027 own thing",
+      "range": {
+        "startLine": 140,
+        "startChar": 0,
+        "endLine": 140,
+        "endChar": 20
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "72914c38_87c247b3",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "Only used by the \u003csiteactivity\u003e tag (a part of SocialProfile) -- alas, that tag, too, loads no CSS by default; the only RL module defined by UserActivity is ext.socialprofile.useractivity.css which is loaded and used only on Special:UserActivity",
+      "range": {
+        "startLine": 181,
+        "startChar": 0,
+        "endLine": 186,
+        "endChar": 1
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6d4890e2_e2154306",
+        "filename": "resources/extensions/extensions.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "MiniInvite ext., used on Special:EmailNewArticle, can piggyback on ext.miniInvite.emailNewArticle.css RL module",
+      "range": {
+        "startLine": 198,
+        "startChar": 0,
+        "endLine": 200,
+        "endChar": 1
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d2d0431_24c6af3e",
+        "filename": "resources/styles/skin.nimbus.login.less",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T13:57:40Z",
+      "side": 1,
+      "message": "EOL WS, not to mention this is literally the same rule as below...",
+      "range": {
+        "startLine": 1,
+        "startChar": 11,
+        "endLine": 1,
+        "endChar": 12
+      },
+      "revId": "382807c113424db296239df45a36edd7251b84d9",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
