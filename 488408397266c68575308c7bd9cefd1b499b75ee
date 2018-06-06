@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "94672793_22d8ffc3",
+        "filename": "includes/NimbusTemplate.php",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T08:20:15Z",
+      "side": 1,
+      "message": "Because Message#__toString is a thing, this will work but is not the recommended approach; as per [[mw:Manual:Messages API]] you\u0027re recommended to specify an output format, such as -\u003etext() or -\u003eplain() etc. *but* this is hardly a big deal because I\u0027m sure that many of the message formats used this file/class are *not* ideal; so we should fix that eventually in the future, but for now this is OK and not a blocker.",
+      "range": {
+        "startLine": 226,
+        "startChar": 103,
+        "endLine": 226,
+        "endChar": 125
+      },
+      "revId": "488408397266c68575308c7bd9cefd1b499b75ee",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f55d26d1_5f12d10c",
+        "filename": "resources/styles/skin.nimbus.actiontabs.less",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T08:20:15Z",
+      "side": 1,
+      "message": "Per the usual CSS/LESS coding conventions, shouldn\u0027t this be lowercase? (If/when so, ditto for L10, L17, L44, L56, L60, L73)",
+      "range": {
+        "startLine": 7,
+        "startChar": 13,
+        "endLine": 7,
+        "endChar": 14
+      },
+      "revId": "488408397266c68575308c7bd9cefd1b499b75ee",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbfa805c_29e8a745",
+        "filename": "resources/styles/skin.nimbus.actiontabs.less",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T08:20:15Z",
+      "side": 1,
+      "message": "EOL WS",
+      "range": {
+        "startLine": 50,
+        "startChar": 0,
+        "endLine": 50,
+        "endChar": 1
+      },
+      "revId": "488408397266c68575308c7bd9cefd1b499b75ee",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd811504_13c05746",
+        "filename": "resources/styles/skin.nimbus.actiontabs.less",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2018-06-06T08:20:15Z",
+      "side": 1,
+      "message": "EOL WS",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 2
+      },
+      "revId": "488408397266c68575308c7bd9cefd1b499b75ee",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
