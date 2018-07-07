@@ -842,7 +842,7 @@ class NimbusTemplate extends BaseTemplate {
 			</a>';
 		}
 
-		if ( count( $moreLinks ) > 0 ) {
+		if ( is_array( $moreLinks ) && count( $moreLinks ) > 0 ) {
 			$output .= '<div class="mw-skin-nimbus-actiontab more-tab tab-off" id="more-tab">
 				<span>' . wfMessage( 'nimbus-more-actions' )->plain() . '</span>';
 
