@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ebaa338_442e1f30",
+        "filename": "includes/NimbusTemplate.php",
+        "patchSetId": 2
+      },
+      "lineNbr": 845,
+      "author": {
+        "id": 1453
+      },
+      "writtenOn": "2018-07-09T09:09:49Z",
+      "side": 1,
+      "message": "This code is not interested in the actual number of array elements. All it needs to know is if the array is not empty. This can be expressed via if ( $moreLinks !\u003d\u003d [] ).",
+      "range": {
+        "startLine": 845,
+        "startChar": 7,
+        "endLine": 845,
+        "endChar": 30
+      },
+      "revId": "f3eb0de288180ae312bb77ce649a26be4bb4431e",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": false
+    }
+  ]
+}
