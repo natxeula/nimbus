@@ -1,6 +1,6 @@
 {
 	"name": "Nimbus",
-	"version": "3.5.2",
+	"version": "3.5.3",
 	"author": [
 		"Aaron Wright",
 		"David Pean",
@@ -65,6 +65,8 @@
 	},
 	"ResourceModuleSkinStyles": {
 		"nimbus": {
+			"ext.echo.ui": "resources/extensions/Echo/echo.ui.overlay.css",
+			"+ext.echo.styles.badge": "resources/extensions/Echo/echo.ui.css",
 			"+ext.blogPage": "resources/extensions/BlogPage/ext.blogPage.css",
 			"+ext.blogPage.articlesHome": "resources/extensions/BlogPage/articlesHome.css",
 			"+ext.blogPage.create.css": "resources/extensions/BlogPage/create.css",
