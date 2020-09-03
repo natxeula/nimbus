@@ -20,13 +20,24 @@ class SkinNimbus extends SkinTemplate {
 	}
 
 	/**
-	 * Gets the link to the wiki's about page.
+	 * Add footer links
 	 *
-	 * @return string HTML
+	 * @return string[] HTML
 	 */
-	function aboutLink() {
-		// Core uses 'aboutsite' here but we want just 'about'
-		return $this->footerLink( 'about', 'aboutpage' );
+	function getSiteFooterLinks() {
+		$links = parent::getSiteFooterLinks();
+
+		$newLinks = [];
+		foreach ( $links as $key => $value ) {
+			if ( $key === 'about' ) {
+				// Core uses 'aboutsite' here but we want just 'about'
+				$newLinks[$key] = $this->footerLink( 'about', 'aboutpage' );
+			} else {
+				$newLinks[$key] = $value;
+			}
+		}
+
+		return $newLinks;
 	}
 
 	/**
