@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5324f688_935ff2c4",
+        "filename": ".phan/config.php",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 6729
+      },
+      "writtenOn": "2020-10-28T14:38:08Z",
+      "side": 1,
+      "message": "? Should already be included in $cfg[\u0027exclude_analysis_directory_list\u0027]",
+      "range": {
+        "startLine": 18,
+        "startChar": 12,
+        "endLine": 18,
+        "endChar": 32
+      },
+      "revId": "c51f2b1b47c752d36b68d0254c8d83803ce75c73",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951",
+      "unresolved": true
+    }
+  ]
+}
