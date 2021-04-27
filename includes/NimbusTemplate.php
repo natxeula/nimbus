@@ -644,8 +644,9 @@ class NimbusTemplate extends BaseTemplate {
 			// In 1.18, we need the class *and* the title...w/o the title, the
 			// new, jQuery-ified version of the AJAX page watching code dies
 			// if the title attribute is not present
-			if ( !$this->skin->getUser()->isWatched( $title ) ) {
-				$output .= Linker::link(
+			$services = MediaWikiServices::getInstance();
+			if ( !$services->getWatchlistManager()->isWatched( $this->skin->getUser(), $title ) ) {
+				$output .= $services->getLinkRenderer()->makeLink(
 					$full_title,
 					wfMessage( 'watch' )->plain(),
 					[
