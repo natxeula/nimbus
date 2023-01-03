@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70740ac2_9c6f35a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 94
+      },
+      "writtenOn": "2023-01-03T02:02:28Z",
+      "side": 1,
+      "message": "Suggestion: It would be interesting to see this as an extension using the https://www.mediawiki.org/wiki/Manual:Hooks/SkinAfterContent hook so other skins can make use of it.\n\n\nFYI: While testing I noticed https://phabricator.wikimedia.org/T32610",
+      "revId": "96ef2b72872b8c78236eaaabb267baf78a9761a8",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
