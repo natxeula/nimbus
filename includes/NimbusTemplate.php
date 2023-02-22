@@ -23,9 +23,14 @@ use MediaWiki\MediaWikiServices;
  */
 class NimbusTemplate extends BaseTemplate {
 	/**
-	 * @var Skin
+	 * @var SkinNimbus
 	 */
 	public $skin;
+
+	/**
+	 * @var array Sidebar navigation menu structure, V3-style, parsed with getNavigationMenu()
+	 */
+	public $navmenu;
 
 	/**
 	 * Should we show the page title (the <h1> HTML element) for the current
@@ -202,7 +207,6 @@ class NimbusTemplate extends BaseTemplate {
 		<div id="navigation">
 			<div id="navigation-title"><?php echo wfMessage( 'navigation' )->escaped() ?></div>
 			<?php
-				$this->navmenu_array = [];
 				$this->navmenu = $this->getNavigationMenu();
 				echo $this->printMenu( 0 );
 			?>
@@ -332,6 +336,8 @@ class NimbusTemplate extends BaseTemplate {
 	 * Parse MediaWiki-style messages called 'v3sidebar' to array of links,
 	 * saving hierarchy structure.
 	 * Message parsing is limited to first 150 lines only.
+	 *
+	 * @return array
 	 */
 	private function getNavigationMenu() {
 		$message_key = 'nimbus-sidebar';
@@ -361,6 +367,7 @@ class NimbusTemplate extends BaseTemplate {
 			$node['depth'] = strrpos( $line, '*' ) + 1;
 
 			if ( $node['depth'] == $lastDepth ) {
+				// @phan-suppress-next-line PhanTypeInvalidDimOffset
 				$node['parentIndex'] = $nodes[$i]['parentIndex'];
 			} elseif ( $node['depth'] == $lastDepth + 1 ) {
 				$node['parentIndex'] = $i;
@@ -378,6 +385,7 @@ class NimbusTemplate extends BaseTemplate {
 						$node['parentIndex'] = 0;
 						break;
 					}
+					// @phan-suppress-next-line PhanTypeInvalidDimOffset
 					if ( $nodes[$x]['depth'] == $node['depth'] - 1 ) {
 						$node['parentIndex'] = $x;
 						break;
@@ -469,6 +477,7 @@ class NimbusTemplate extends BaseTemplate {
 			return [];
 		}
 
+		$moreWikis = [];
 		foreach ( $lines as $line ) {
 			$moreWikis[] = $this->parseItem( $line );
 		}
@@ -651,6 +660,7 @@ class NimbusTemplate extends BaseTemplate {
 			];
 		}
 		$actions = $this->buildActionBar();
+		$leftLinks = [];
 		$moreLinks = [];
 
 		foreach ( $actions as $action => $value ) {
@@ -948,6 +958,8 @@ class NimbusTemplate extends BaseTemplate {
 	 * Cheap ripoff from /skins/Games/Games.skin.php on 2 July 2013 with only
 	 * one minor change for Nimbus: the addition of the wrapper div
 	 * (.bottom-left-nav-container).
+	 *
+	 * @return string HTML suitable for output
 	 */
 	function getInterlanguageLinksBox() {
 		global $wgHideInterlanguageLinks, $wgOut;
