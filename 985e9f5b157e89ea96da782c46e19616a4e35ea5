@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "844fc0f7_4629adf3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2023-10-04T19:00:42Z",
+      "side": 1,
+      "message": "It\u0027s not great but neither is Nimbus\u0027 overall design in terms of how it renders things like these, soooo...",
+      "revId": "985e9f5b157e89ea96da782c46e19616a4e35ea5",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
