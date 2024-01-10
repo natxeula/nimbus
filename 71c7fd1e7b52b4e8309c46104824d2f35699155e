@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8a7c63b_7e5e218c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2024-01-10T01:10:56Z",
+      "side": 1,
+      "message": "I\u0027m willing to take your word and this simple two-liner for it, although I do wish I understood *how* that can _ever_ happen...AIUI even core assumes that a $template-\u003eget( \u0027footerlinks\u0027 ) call will always return array, never null. Weird.",
+      "revId": "71c7fd1e7b52b4e8309c46104824d2f35699155e",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
