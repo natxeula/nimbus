@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6db05569_d2d002d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2024-09-29T10:03:05Z",
+      "side": 1,
+      "message": "Kinda hard to see what the CI failure is when the jerkins page returns 404 Not Found :D But as a human, I can verify that this is fine and I\u0027m more than happy to merge this. (The phan failure was/is *probably* related to wfGetDB() usage, I bet...)",
+      "revId": "39e1a37cffdbb1ad276edae39f56f6231b33de68",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
