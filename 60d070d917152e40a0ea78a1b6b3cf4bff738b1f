@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e469dbb3_d6903b3e",
+        "filename": "includes/NimbusTemplate.php",
+        "patchSetId": 1
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1453
+      },
+      "writtenOn": "2024-11-28T09:09:36Z",
+      "side": 1,
+      "message": "It looks like this should use `htmlspecialchars()` as well?",
+      "revId": "60d070d917152e40a0ea78a1b6b3cf4bff738b1f",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
