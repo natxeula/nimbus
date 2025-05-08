@@ -13,7 +13,7 @@
 	"descriptionmsg": "nimbus-desc",
 	"type": "skin",
 	"requires": {
-		"MediaWiki": ">= 1.40"
+		"MediaWiki": ">= 1.43"
 	},
 	"ConfigRegistry": {
 		"nimbus": "GlobalVarConfig::newInstance"
@@ -56,7 +56,6 @@
 				"interface-category": true,
 				"content-tables": true,
 				"i18n-ordered-lists": true,
-				"i18n-all-lists-margins": true,
 				"i18n-headings": true,
 				"elements": true,
 				"interface": true,
