@@ -16,6 +16,24 @@
       "message": "I am still seeing:\n\n[1.43] The use of the `interface-message-box` feature with SkinModule is deprecated in favor of CodexModule. Please remove this feature.More information can be found at [[mw:Manual:ResourceLoaderSkinModule]].\n\nDo you want to also fix this as part of this change?",
       "revId": "5d6c29383e7f239c2efe73778365ff5dce19e0a7",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9992738_6bdbdd58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2025-05-10T23:23:50Z",
+      "side": 1,
+      "message": "Either way is fine by me; I haven\u0027t really had the time to investigate that, but given the widespread prevalence of this i18n-all-lists-margins thing, I figured I\u0027d submit a set of mostly self-contained patches against the majority of impacted skins to fix that and, if not already so, make the skin(s) in question require MW 1.43 or newer.\n\nIf there are no functional changes and it\u0027s as simple as removing one line from skin.json, I\u0027d be more than happy to bundle it into this patchset, but I suspect this probably isn\u0027t the only skin with that \"issue\"...",
+      "parentUuid": "4a998888_9e758a54",
+      "revId": "5d6c29383e7f239c2efe73778365ff5dce19e0a7",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
     }
   ]
 }
