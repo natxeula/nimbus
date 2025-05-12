@@ -34,6 +34,24 @@
       "parentUuid": "4a998888_9e758a54",
       "revId": "5d6c29383e7f239c2efe73778365ff5dce19e0a7",
       "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e7954a5_5f01b657",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 94
+      },
+      "writtenOn": "2025-05-12T14:45:10Z",
+      "side": 1,
+      "message": "Unless the skin makes use of Html::messageBox or cdx-message (which this one doesn\u0027t), it\u0027s just removing the line. I amended this one to show what it looks like (I can +2 once you\u0027ve acked)",
+      "parentUuid": "c9992738_6bdbdd58",
+      "revId": "5d6c29383e7f239c2efe73778365ff5dce19e0a7",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
     }
   ]
 }
