@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1c67991_0c8fc7cb",
+        "filename": "includes/SkinNimbus.php",
+        "patchSetId": 3
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 11926
+      },
+      "writtenOn": "2025-11-01T20:24:26Z",
+      "side": 1,
+      "message": "Both the output and the options are returned here to avoid constructing a second ParserOptions object if either RandomFeaturedUser doesn\u0027t exist and nothing is parsed or if parseRandomFeaturedUserTag creates one already.",
+      "revId": "cb535240774cf512ee3c466abb7c64c7aa45d6dd",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
