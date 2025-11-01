@@ -16,7 +16,7 @@
 		"MediaWiki": ">= 1.43"
 	},
 	"ConfigRegistry": {
-		"nimbus": "GlobalVarConfig::newInstance"
+		"nimbus": "MediaWiki\\Config\\GlobalVarConfig::newInstance"
 	},
 	"ValidSkinNames": {
 		"nimbus": {
