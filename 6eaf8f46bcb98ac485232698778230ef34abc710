@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5355f55f_e5305c0c",
+        "filename": "skin.json",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1453
+      },
+      "writtenOn": "2025-11-03T11:41:56Z",
+      "side": 1,
+      "message": "GlobalVarConfig is namespaced since 1.41. 👍",
+      "revId": "6eaf8f46bcb98ac485232698778230ef34abc710",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
