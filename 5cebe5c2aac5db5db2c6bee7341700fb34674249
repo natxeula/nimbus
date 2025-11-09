@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35b0c5bc_89b23143",
+        "filename": "includes/SkinNimbus.php",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 11926
+      },
+      "writtenOn": "2025-11-09T12:42:23Z",
+      "side": 1,
+      "message": "According to the docs, this is nullable... @ashley@uncyclomedia.co do you know by any chance whether this can actually be null in this context, or what to pass here instead if it\u0027s null?\nThe docs for `LinkRenderer::makeExternalLink` state that the parameter can\u0027t be null, but that isn\u0027t actually enforced, and the object is only passed to `Parser::getExternalLinkRel` currently, which allows null. But I don\u0027t think it\u0027s a good idea to rely on this behaviour...",
+      "revId": "5cebe5c2aac5db5db2c6bee7341700fb34674249",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
