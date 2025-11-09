@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20055bb9_62b97ee3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2025-11-09T11:45:42Z",
+      "side": 1,
+      "message": "Nice! Could probably add a whole bunch of relevant \"use ...\" statements as well if and when requiring 1.43+. I\u0027m not blocking this due to the documentation \"issue\" (see inline), but should you stumble upon this file/codebase in the near future, it\u0027d be neat if you can fix it, but if not, I\u0027ll probably get to it at some point when cleaning up Nimbus again.",
+      "revId": "5966c9f05f70b317fd2b77a46fc4ba48f9dc56af",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21ba6ee2_c6ae04d4",
+        "filename": "includes/SkinNimbus.php",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2025-11-09T11:45:42Z",
+      "side": 1,
+      "message": "This and L231 below should probably be updated :)",
+      "range": {
+        "startLine": 226,
+        "startChar": 62,
+        "endLine": 227,
+        "endChar": 16
+      },
+      "revId": "5966c9f05f70b317fd2b77a46fc4ba48f9dc56af",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
