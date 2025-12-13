@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fa8f743_eb5c6beb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 243
+      },
+      "writtenOn": "2025-12-13T10:04:26Z",
+      "side": 1,
+      "message": "Cool stuff, thanks! 🎉",
+      "revId": "40b2e9c8382bf5ecdefca80f92bf9d85377f7db8",
+      "serverId": "e9e9afe9-4712-486d-8885-f54b72dd1951"
+    }
+  ]
+}
